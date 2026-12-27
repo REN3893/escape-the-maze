@@ -16,11 +16,25 @@ There is **no map**. You must find your way using only what the game tells you a
 
 ## 2. Starting the game
 
-From the project folder (the one that contains `escape_the_maze` and `tests`):
+There are two easy ways to start. Both need only Python 3.10 or newer.
+
+**Option A: the single file (easiest).** Run `main.py` from the repo root, next to the `escape-the-maze` folder. It contains the whole game, so nothing else is needed:
 
 ```
-python -m escape_the_maze
+python main.py
 ```
+
+**Option B: the package.** Go into the `escape-the-maze` folder, then into the `escape_the_maze` folder (the one that contains `cli.py`), and run `cli.py`:
+
+```
+cd escape-the-maze
+cd escape_the_maze
+python cli.py
+```
+
+Both start the same game. You can also run them by double-clicking or with your editor's Run button.
+
+> `python -m escape-the-maze` (with hyphens) does not work, because Python module names can't contain `-`. Use `python cli.py` as above, or `python -m escape_the_maze` (with underscores) from the `escape-the-maze` folder.
 
 1. Enter a **player name**.
 2. If a saved game exists for that name, you are asked `Resume? (y/n)`.
